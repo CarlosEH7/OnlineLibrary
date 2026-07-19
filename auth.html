@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome — Leaf &amp; Letter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="auth.css" />
+  </head>
+  <body class="auth-page">
+    <div class="grain"></div>
+    <a href="index.html#collection" class="auth-brand"><span>✦</span> leaf <i>&amp;</i> letter</a>
+    <main class="auth-layout">
+      <section class="auth-art"><div class="auth-sun">☼</div><p>every reader<br />has a story.</p><div class="auth-book">YOUR<br />NEXT<br />CHAPTER</div></section>
+      <section class="auth-content">
+        <p class="eyebrow">YOUR LEAF &amp; LETTER</p>
+        <h1 id="formTitle">Welcome back.</h1>
+        <p class="auth-intro" id="formIntro">Sign in to keep your favorite stories close.</p>
+        <form id="loginForm" class="auth-form">
+          <label>Email or username<input required type="text" autocomplete="username" placeholder="you@example.com" /></label>
+          <label>Password<input required type="password" autocomplete="current-password" placeholder="••••••••" /></label>
+          <button class="auth-submit" type="submit">Log in <span>→</span></button>
+        </form>
+        <form id="registerForm" class="auth-form hidden">
+          <div class="name-row"><label>First name<input required id="firstName" type="text" autocomplete="given-name" /></label><label>Last name<input required type="text" autocomplete="family-name" /></label></div>
+          <label>Email<input required type="email" autocomplete="email" placeholder="you@example.com" /></label>
+          <label>Password<input required type="password" autocomplete="new-password" placeholder="At least 8 characters" minlength="8" /></label>
+          <label>Phone number<input required type="tel" autocomplete="tel" placeholder="(555) 000-0000" /></label>
+          <button class="auth-submit" type="submit">Create account <span>→</span></button>
+        </form>
+        <p class="switch-copy" id="switchCopy">New here? <button id="switchForm">Create an account</button></p>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </section>
+    </main>
+    <script src="auth.js"></script>
+  </body>
+</html>
